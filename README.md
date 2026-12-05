@@ -21,6 +21,10 @@
 </p>
 
 <p align="center">
+  <img src="https://raw.githubusercontent.com/BTCX7/BTCX7/main/cat.svg" width="100%" alt="Purple cat walking" />
+</p>
+
+<p align="center">
   <img src="https://komarev.com/ghpvc/?username=BTCX7&style=for-the-badge&color=7C3AED&labelColor=1A0033&label=MOONLIT+VISITORS" />
 </p>
 
